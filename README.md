@@ -1,22 +1,17 @@
-# DIE ANTWOORD (React)
+# DIE ANTWOORD
 
-Same Framer design as the copied site — HTML files are unchanged. React only routes them.
+Original Framer pages (HTTrack) served via Vite. Scroll animations need the site as the **top-level** page (`/`), not inside an iframe.
 
 ## Structure
 
 ```
 dieantwoord/
-├── src/
-│   ├── App.jsx              # React Router
-│   ├── main.jsx
-│   ├── sitePages.js         # maps routes → HTML files
-│   └── components/
-│       └── SiteFrame.jsx    # loads original HTML 1:1
+├── vite.config.js           # serves public/site at /
 ├── public/
-│   ├── site/                # original .html pages (DO NOT redesign)
+│   ├── site/                # original HTML (index, about, lyrics…)
 │   ├── framerusercontent.com/
-│   └── cdn.jsdelivr.net/
-└── package.json
+│   └── cdn.jsdelivr.net/    # Lenis smooth scroll
+└── src/                     # Vite/React shell only
 ```
 
 ## Run
@@ -26,7 +21,7 @@ npm install
 npm run dev
 ```
 
-Open http://127.0.0.1:5173/
+Open **http://127.0.0.1:5173/** — Lenis + Framer scroll run here.
 
 ## Live
 
@@ -34,4 +29,4 @@ Open http://127.0.0.1:5173/
 npm run build
 ```
 
-Upload the `dist/` folder only.
+Upload the `dist/` folder (root `index.html` is the Framer home page).

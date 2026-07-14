@@ -591,10 +591,11 @@ html.framer-loader-active #framer-head-loader {
 
 <script>
   document.addEventListener("DOMContentLoaded", function () {
-    const HOME_PATHS = ["/", "/home"]
+    const HOME_PATHS = ["/", "/home", "/site", "/site/", "/site/index.html", "/index.html"]
 
     function isHomePage() {
-      return HOME_PATHS.includes(window.location.pathname)
+      const path = window.location.pathname.replace(/\/+$/, "") || "/"
+      return HOME_PATHS.includes(window.location.pathname) || HOME_PATHS.includes(path) || path.endsWith("/site/index.html")
     }
 
     function initLenis() {
