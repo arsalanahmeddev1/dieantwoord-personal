@@ -1,0 +1,582 @@
+/* Liberty Animation Studio — extended sections (matches existing site tokens) */
+#liberty-studio {
+  --las-bg: #000;
+  --las-ink: #fff;
+  --las-muted: #b8b0a8;
+  --las-accent: #ff5e00;
+  --las-accent-dim: #b24200;
+  --las-panel: #1c1c1c;
+  --las-line: rgba(255, 255, 255, 0.12);
+  --las-max: 72rem;
+  --las-pad: clamp(1.25rem, 4vw, 2.75rem);
+  --las-display: "ArialBlackRegular Regular", "Arial Black", Arial, sans-serif;
+  --las-body: "Conduit ITC Pro Regular", "Conduit Std Regular", Arial, sans-serif;
+  background: var(--las-bg);
+  color: var(--las-ink);
+  font-family: var(--las-body);
+  font-size: 1.05rem;
+  line-height: 1.55;
+  position: relative;
+  z-index: 2;
+}
+
+#liberty-studio *,
+#liberty-studio *::before,
+#liberty-studio *::after {
+  box-sizing: border-box;
+}
+
+#liberty-studio a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#liberty-studio .las-wrap {
+  width: min(100% - (var(--las-pad) * 2), var(--las-max));
+  margin-inline: auto;
+}
+
+#liberty-studio .las-section {
+  padding: clamp(4rem, 10vw, 7.5rem) 0;
+  border-top: 1px solid var(--las-line);
+}
+
+#liberty-studio .las-kicker {
+  margin: 0 0 0.75rem;
+  color: var(--las-accent);
+  font-family: var(--las-display);
+  font-size: 0.85rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+#liberty-studio .las-h2 {
+  margin: 0 0 1rem;
+  font-family: var(--las-display);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 0.95;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+#liberty-studio .las-lead {
+  margin: 0;
+  max-width: 40rem;
+  color: var(--las-muted);
+}
+
+#liberty-studio .las-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0.75rem 1.35rem;
+  border: 2px solid var(--las-accent);
+  font-family: var(--las-display);
+  font-size: 0.95rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+#liberty-studio .las-btn--primary {
+  background: var(--las-accent);
+  color: #000;
+}
+
+#liberty-studio .las-btn--primary:hover {
+  background: #ff7a2e;
+  border-color: #ff7a2e;
+}
+
+#liberty-studio .las-btn--ghost {
+  background: transparent;
+  color: var(--las-ink);
+}
+
+#liberty-studio .las-btn--ghost:hover {
+  background: rgba(255, 94, 0, 0.12);
+}
+
+#liberty-studio .las-btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+/* Hero overlay (does not replace Framer hero — sits as studio intro after Framer scroll) */
+#liberty-studio .las-hero {
+  padding: clamp(4.5rem, 12vw, 8rem) 0 clamp(3rem, 8vw, 5rem);
+  border-top: 0;
+  background:
+    radial-gradient(ellipse 80% 55% at 50% 0%, rgba(255, 94, 0, 0.22), transparent 70%),
+    #000;
+}
+
+#liberty-studio .las-hero h1 {
+  margin: 0 0 1rem;
+  max-width: 16ch;
+  font-family: var(--las-display);
+  font-size: clamp(2.6rem, 8vw, 5.5rem);
+  line-height: 0.9;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+#liberty-studio .las-hero .las-lead {
+  font-size: 1.15rem;
+}
+
+/* Logos */
+#liberty-studio .las-logos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+@media (min-width: 720px) {
+  #liberty-studio .las-logos {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+#liberty-studio .las-logo {
+  display: grid;
+  place-items: center;
+  min-height: 4.25rem;
+  border: 1px solid var(--las-line);
+  background: var(--las-panel);
+  color: var(--las-muted);
+  font-family: var(--las-display);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 0.5rem;
+}
+
+/* About */
+#liberty-studio .las-about-grid {
+  display: grid;
+  gap: 2rem;
+  margin-top: 2.25rem;
+}
+
+@media (min-width: 900px) {
+  #liberty-studio .las-about-grid {
+    grid-template-columns: 1.1fr 1fr;
+    align-items: start;
+  }
+}
+
+#liberty-studio .las-about-points {
+  display: grid;
+  gap: 1.25rem;
+}
+
+#liberty-studio .las-about-points h3 {
+  margin: 0 0 0.35rem;
+  font-family: var(--las-display);
+  font-size: 1.1rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--las-accent);
+}
+
+#liberty-studio .las-about-points p {
+  margin: 0;
+  color: var(--las-muted);
+}
+
+/* Services / Why / Process / etc. lists */
+#liberty-studio .las-grid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2.25rem;
+}
+
+@media (min-width: 700px) {
+  #liberty-studio .las-grid--2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #liberty-studio .las-grid--3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  #liberty-studio .las-grid--4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+#liberty-studio .las-item {
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--las-line);
+}
+
+#liberty-studio .las-item h3 {
+  margin: 0 0 0.4rem;
+  font-family: var(--las-display);
+  font-size: 1.05rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+#liberty-studio .las-item p {
+  margin: 0;
+  color: var(--las-muted);
+}
+
+#liberty-studio .las-process {
+  counter-reset: las-step;
+}
+
+#liberty-studio .las-process .las-item {
+  position: relative;
+  padding-left: 3.25rem;
+}
+
+#liberty-studio .las-process .las-item::before {
+  counter-increment: las-step;
+  content: counter(las-step, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 1.25rem;
+  color: var(--las-accent);
+  font-family: var(--las-display);
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+}
+
+/* Portfolio */
+#liberty-studio .las-work {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2.25rem;
+}
+
+@media (min-width: 800px) {
+  #liberty-studio .las-work {
+    grid-template-columns: 1.3fr 1fr;
+    grid-template-rows: auto auto;
+  }
+  #liberty-studio .las-work-card--feature {
+    grid-row: span 2;
+  }
+}
+
+#liberty-studio .las-work-card {
+  position: relative;
+  min-height: 14rem;
+  overflow: hidden;
+  border: 1px solid var(--las-line);
+  background:
+    linear-gradient(160deg, rgba(255, 94, 0, 0.35), transparent 55%),
+    var(--las-panel);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.25rem;
+}
+
+#liberty-studio .las-work-card--feature {
+  min-height: 22rem;
+}
+
+#liberty-studio .las-work-card span {
+  color: var(--las-accent);
+  font-family: var(--las-display);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+#liberty-studio .las-work-card h3 {
+  margin: 0.4rem 0 0;
+  font-family: var(--las-display);
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+/* Stats */
+#liberty-studio .las-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+@media (min-width: 800px) {
+  #liberty-studio .las-stats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+#liberty-studio .las-stat strong {
+  display: block;
+  font-family: var(--las-display);
+  font-size: clamp(2.4rem, 6vw, 3.5rem);
+  line-height: 1;
+  color: var(--las-accent);
+}
+
+#liberty-studio .las-stat span {
+  display: block;
+  margin-top: 0.45rem;
+  color: var(--las-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.85rem;
+}
+
+/* Testimonials */
+#liberty-studio .las-quote {
+  margin: 0;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--las-line);
+}
+
+#liberty-studio .las-quote p {
+  margin: 0 0 1rem;
+  font-size: 1.15rem;
+}
+
+#liberty-studio .las-quote footer {
+  color: var(--las-accent);
+  font-family: var(--las-display);
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+#liberty-studio .las-stars {
+  color: var(--las-accent);
+  letter-spacing: 0.15em;
+  margin-bottom: 0.65rem;
+}
+
+/* Pricing */
+#liberty-studio .las-price {
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--las-line);
+  display: grid;
+  gap: 0.75rem;
+}
+
+@media (min-width: 800px) {
+  #liberty-studio .las-price {
+    grid-template-columns: 10rem 1fr auto;
+    align-items: start;
+  }
+}
+
+#liberty-studio .las-price h3 {
+  margin: 0;
+  font-family: var(--las-display);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+#liberty-studio .las-price .las-amount {
+  color: var(--las-accent);
+  font-family: var(--las-display);
+  font-size: 1.4rem;
+}
+
+#liberty-studio .las-price ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--las-muted);
+}
+
+#liberty-studio .las-price li + li {
+  margin-top: 0.35rem;
+}
+
+/* FAQ */
+#liberty-studio .las-faq details {
+  border-top: 1px solid var(--las-line);
+  padding: 1rem 0;
+}
+
+#liberty-studio .las-faq summary {
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--las-display);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-size: 1rem;
+}
+
+#liberty-studio .las-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+#liberty-studio .las-faq summary::after {
+  content: "+";
+  float: right;
+  color: var(--las-accent);
+}
+
+#liberty-studio .las-faq details[open] summary::after {
+  content: "–";
+}
+
+#liberty-studio .las-faq p {
+  margin: 0.85rem 0 0;
+  color: var(--las-muted);
+  max-width: 42rem;
+}
+
+/* CTA band */
+#liberty-studio .las-cta-band {
+  background: linear-gradient(180deg, rgba(255, 94, 0, 0.18), transparent 70%), #000;
+}
+
+#liberty-studio .las-cta-band .las-h2 {
+  max-width: 16ch;
+}
+
+/* Contact */
+#liberty-studio .las-contact {
+  display: grid;
+  gap: 2.5rem;
+  margin-top: 2rem;
+}
+
+@media (min-width: 900px) {
+  #liberty-studio .las-contact {
+    grid-template-columns: 1fr 1.1fr;
+  }
+}
+
+#liberty-studio .las-contact-list {
+  display: grid;
+  gap: 1rem;
+}
+
+#liberty-studio .las-contact-list a {
+  color: var(--las-accent);
+  font-family: var(--las-display);
+  letter-spacing: 0.04em;
+}
+
+#liberty-studio .las-form {
+  display: grid;
+  gap: 0.85rem;
+}
+
+#liberty-studio .las-form label {
+  display: grid;
+  gap: 0.35rem;
+  color: var(--las-muted);
+  font-size: 0.9rem;
+}
+
+#liberty-studio .las-form input,
+#liberty-studio .las-form select,
+#liberty-studio .las-form textarea {
+  width: 100%;
+  padding: 0.85rem 0.9rem;
+  border: 1px solid var(--las-line);
+  background: var(--las-panel);
+  color: var(--las-ink);
+  font: inherit;
+}
+
+#liberty-studio .las-form input:focus,
+#liberty-studio .las-form select:focus,
+#liberty-studio .las-form textarea:focus {
+  outline: 1px solid var(--las-accent);
+  border-color: var(--las-accent);
+}
+
+#liberty-studio .las-form-note {
+  margin: 0;
+  min-height: 1.25rem;
+  color: var(--las-accent);
+  font-size: 0.9rem;
+}
+
+/* Footer */
+#liberty-studio .las-footer {
+  padding: 3rem 0 2.5rem;
+  border-top: 1px solid var(--las-line);
+}
+
+#liberty-studio .las-footer-grid {
+  display: grid;
+  gap: 2rem;
+}
+
+@media (min-width: 800px) {
+  #liberty-studio .las-footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  }
+}
+
+#liberty-studio .las-footer h3 {
+  margin: 0 0 0.85rem;
+  font-family: var(--las-display);
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--las-accent);
+}
+
+#liberty-studio .las-footer ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#liberty-studio .las-footer li + li {
+  margin-top: 0.4rem;
+}
+
+#liberty-studio .las-footer a:hover {
+  color: var(--las-accent);
+}
+
+#liberty-studio .las-footer-brand {
+  font-family: var(--las-display);
+  font-size: 1.35rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin: 0 0 0.75rem;
+}
+
+#liberty-studio .las-legal {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--las-line);
+  color: var(--las-muted);
+  font-size: 0.85rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  justify-content: space-between;
+}
+
+/* Soft reveal — complements existing Lenis/Framer motion, does not replace it */
+#liberty-studio .las-reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+#liberty-studio .las-reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #liberty-studio .las-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
