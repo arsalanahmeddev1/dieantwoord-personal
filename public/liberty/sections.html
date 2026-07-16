@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="/liberty/liberty.css" />
 <section id="liberty-studio" aria-label="Liberty Animation Studio">
   <!-- Hero -->
-  <div class="las-section las-hero" id="las-hero">
+  <div class="las-section las-section--black las-hero" id="las-hero">
     <div class="las-wrap las-reveal">
       <p class="las-kicker">Liberty Animation Studio</p>
       <h1>Motion that hits hard and stays memorable</h1>
@@ -18,7 +18,7 @@
   </div>
 
   <!-- Trusted By -->
-  <div class="las-section" id="las-trusted">
+  <div class="las-section las-section--orange" id="las-trusted">
     <div class="las-wrap las-reveal">
       <p class="las-kicker">Trusted By</p>
       <h2 class="las-h2">Brands &amp; creators who move with us</h2>
@@ -35,7 +35,7 @@
   </div>
 
   <!-- About -->
-  <div class="las-section" id="las-about">
+  <div class="las-section las-section--black" id="las-about">
     <div class="las-wrap las-reveal">
       <p class="las-kicker">About</p>
       <h2 class="las-h2">About Liberty Animation Studio</h2>
@@ -65,7 +65,7 @@
   </div>
 
   <!-- Services -->
-  <div class="las-section" id="las-services">
+  <div class="las-section las-section--orange" id="las-services">
     <div class="las-wrap las-reveal">
       <p class="las-kicker">Services</p>
       <h2 class="las-h2">Our Services</h2>
@@ -84,7 +84,7 @@
   </div>
 
   <!-- Why Choose Us -->
-  <div class="las-section" id="las-why">
+  <div class="las-section las-section--black" id="las-why">
     <div class="las-wrap las-reveal">
       <p class="las-kicker">Why Us</p>
       <h2 class="las-h2">Why Choose Us</h2>
@@ -99,7 +99,7 @@
   </div>
 
   <!-- Process -->
-  <div class="las-section" id="las-process">
+  <div class="las-section las-section--orange" id="las-process">
     <div class="las-wrap las-reveal">
       <p class="las-kicker">Process</p>
       <h2 class="las-h2">Our Process</h2>
@@ -115,23 +115,56 @@
   </div>
 
   <!-- Portfolio -->
-  <div class="las-section" id="las-portfolio">
+  <div class="las-section las-section--black" id="las-portfolio">
     <div class="las-wrap las-reveal">
       <p class="las-kicker">Portfolio</p>
       <h2 class="las-h2">Featured Portfolio</h2>
       <p class="las-lead">Recent projects, demo reel moments, and before/after polish examples.</p>
       <div class="las-work">
         <article class="las-work-card las-work-card--feature">
-          <span>Demo reel</span>
-          <h3>Studio showreel 2026</h3>
+          <img
+            class="las-work-media"
+            src="/liberty/portfolio/showreel.jpg"
+            alt="Cinema audience watching a film premiere"
+            width="1600"
+            height="1067"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="las-work-content">
+            <span>Demo reel</span>
+            <h3>Studio showreel 2026</h3>
+          </div>
         </article>
         <article class="las-work-card">
-          <span>Recent project</span>
-          <h3>Brand launch film</h3>
+          <img
+            class="las-work-media"
+            src="/liberty/portfolio/brand-launch.jpg"
+            alt="Cinematic camera capturing a brand film moment"
+            width="1400"
+            height="933"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="las-work-content">
+            <span>Recent project</span>
+            <h3>Brand launch film</h3>
+          </div>
         </article>
         <article class="las-work-card">
-          <span>Before / after</span>
-          <h3>Color &amp; VFX pass</h3>
+          <img
+            class="las-work-media"
+            src="/liberty/portfolio/color-vfx.jpg"
+            alt="Video timeline and color grading in post-production"
+            width="1400"
+            height="933"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="las-work-content">
+            <span>Before / after</span>
+            <h3>Color &amp; VFX pass</h3>
+          </div>
         </article>
       </div>
       <div class="las-btn-row">
@@ -141,46 +174,67 @@
   </div>
 
   <!-- Stats -->
-  <div class="las-section" id="las-results">
+  <div class="las-section las-section--orange" id="las-results">
     <div class="las-wrap las-reveal">
       <p class="las-kicker">Results</p>
       <h2 class="las-h2">Results / Statistics</h2>
       <div class="las-stats">
-        <div class="las-stat"><strong>240+</strong><span>Projects completed</span></div>
-        <div class="las-stat"><strong>120+</strong><span>Happy clients</span></div>
-        <div class="las-stat"><strong>8</strong><span>Years of experience</span></div>
-        <div class="las-stat"><strong>18</strong><span>Countries served</span></div>
+        <div class="las-stat"><strong data-count="240" data-suffix="+">0+</strong><span>Projects completed</span></div>
+        <div class="las-stat"><strong data-count="120" data-suffix="+">0+</strong><span>Happy clients</span></div>
+        <div class="las-stat"><strong data-count="8">0</strong><span>Years of experience</span></div>
+        <div class="las-stat"><strong data-count="18">0</strong><span>Countries served</span></div>
       </div>
     </div>
   </div>
 
   <!-- Testimonials -->
-  <div class="las-section" id="las-testimonials">
+  <div class="las-section las-section--black" id="las-testimonials">
     <div class="las-wrap las-reveal">
       <p class="las-kicker">Testimonials</p>
       <h2 class="las-h2">What clients say</h2>
-      <div class="las-grid las-grid--2">
-        <blockquote class="las-quote">
-          <div class="las-stars" aria-label="5 star rating">★★★★★</div>
-          <p>“Liberty turned a rough product dump into a launch film that actually made people feel something.”</p>
-          <footer>Maya Chen — Orbit Foods</footer>
-        </blockquote>
-        <blockquote class="las-quote">
-          <div class="las-stars" aria-label="5 star rating">★★★★★</div>
-          <p>“Fast, sharp, and endlessly collaborative. Our YouTube retention jumped the week their edits went live.”</p>
-          <footer>Jonas Reed — Pulse Media</footer>
-        </blockquote>
-        <blockquote class="las-quote">
-          <div class="las-stars" aria-label="5 star rating">★★★★★</div>
-          <p>“The logo animation and social pack made our rebrand feel expensive without the agency chaos.”</p>
-          <footer>Samira Alvi — BrightPath</footer>
-        </blockquote>
+      <div class="las-videos" aria-label="Client video testimonials">
+        <video
+          class="las-video"
+          controls
+          playsinline
+          preload="metadata"
+          src="/videos/Deb-Review.mp4"
+        >
+          Your browser does not support the video tag.
+        </video>
+        <video
+          class="las-video"
+          controls
+          playsinline
+          preload="metadata"
+          src="/videos/Gina-Review.mp4"
+        >
+          Your browser does not support the video tag.
+        </video>
+        <video
+          class="las-video"
+          controls
+          playsinline
+          preload="metadata"
+          src="/videos/John-Review.mp4"
+        >
+          Your browser does not support the video tag.
+        </video>
+        <video
+          class="las-video"
+          controls
+          playsinline
+          preload="metadata"
+          src="/videos/Testimonial4.mp4"
+        >
+          Your browser does not support the video tag.
+        </video>
       </div>
     </div>
   </div>
 
   <!-- Pricing -->
-  <div class="las-section" id="las-pricing">
+  <div class="las-section las-section--orange" id="las-pricing">
     <div class="las-wrap las-reveal">
       <p class="las-kicker">Pricing</p>
       <h2 class="las-h2">Packages</h2>
@@ -235,7 +289,7 @@
   </div>
 
   <!-- FAQ -->
-  <div class="las-section" id="las-faq">
+  <div class="las-section las-section--black" id="las-faq">
     <div class="las-wrap las-reveal">
       <p class="las-kicker">FAQ</p>
       <h2 class="las-h2">Frequently Asked Questions</h2>
@@ -265,7 +319,7 @@
   </div>
 
   <!-- CTA -->
-  <div class="las-section las-cta-band" id="las-cta">
+  <div class="las-section las-section--orange las-cta-band" id="las-cta">
     <div class="las-wrap las-reveal">
       <p class="las-kicker">Start a project</p>
       <h2 class="las-h2">Let’s Bring Your Vision to Life</h2>
@@ -278,7 +332,7 @@
   </div>
 
   <!-- Contact -->
-  <div class="las-section" id="las-contact">
+  <div class="las-section las-section--black" id="las-contact">
     <div class="las-wrap las-reveal">
       <p class="las-kicker">Contact</p>
       <h2 class="las-h2">Contact Section</h2>
@@ -339,7 +393,7 @@
   </div>
 
   <!-- Footer -->
-  <footer class="las-footer">
+  <footer class="las-footer las-section--orange">
     <div class="las-wrap">
       <div class="las-footer-grid las-reveal">
         <div>
