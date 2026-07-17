@@ -1,4 +1,4 @@
-/* Liberty Animation Studio — extended sections (matches existing site tokens) */
+/* Liberty Animation Studio ? extended sections (matches existing site tokens) */
 #liberty-studio {
   --las-bg: #000;
   --las-ink: #fff;
@@ -55,7 +55,7 @@
   z-index: 3;
 }
 
-/* Alternating bands: black ↔ theme orange */
+/* Alternating bands: black ? theme orange */
 #liberty-studio .las-section--black {
   background: #000;
   color: var(--las-ink);
@@ -221,7 +221,7 @@
   margin-top: 1.75rem;
 }
 
-/* Hero overlay (does not replace Framer hero — sits as studio intro after Framer scroll) */
+/* Hero overlay (does not replace Framer hero ? sits as studio intro after Framer scroll) */
 #liberty-studio .las-hero {
   border-top: 0;
   background:
@@ -500,7 +500,7 @@
   font-size: 0.85rem;
 }
 
-/* Testimonials — centered video row */
+/* Testimonials ? centered video row */
 #liberty-studio .las-videos {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -594,7 +594,7 @@
 }
 
 #liberty-studio .las-faq details[open] summary::after {
-  content: "–";
+  content: "?";
 }
 
 #liberty-studio .las-faq p {
@@ -728,7 +728,7 @@
   justify-content: space-between;
 }
 
-/* Soft reveal — complements existing Lenis/Framer motion, does not replace it */
+/* Soft reveal ? complements existing Lenis/Framer motion, does not replace it */
 #liberty-studio .las-reveal {
   opacity: 0;
   transform: translateY(28px);
@@ -748,3 +748,125 @@
   }
 }
 
+
+/* Lore carousel testimonial videos ? native controls, clickable above Framer layers */
+#lore video[data-las-lore-video],
+[data-framer-name="lore"] video[data-las-lore-video] {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  pointer-events: auto !important;
+  position: relative !important;
+  z-index: 6 !important;
+  background: #000 !important;
+}
+
+/* Pull control bar inward so play/pause clears the folder mask notches */
+#lore video[data-las-lore-video]::-webkit-media-controls-enclosure,
+[data-framer-name="lore"] video[data-las-lore-video]::-webkit-media-controls-enclosure {
+  width: auto !important;
+  max-width: none !important;
+  margin: 0 12% 6% !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  overflow: visible !important;
+}
+
+#lore video[data-las-lore-video]::-webkit-media-controls-panel,
+[data-framer-name="lore"] video[data-las-lore-video]::-webkit-media-controls-panel {
+  padding-left: 10px !important;
+  padding-right: 10px !important;
+  box-sizing: border-box !important;
+}
+
+#lore video[data-las-lore-video]::-webkit-media-controls-play-button,
+[data-framer-name="lore"] video[data-las-lore-video]::-webkit-media-controls-play-button {
+  display: flex !important;
+  opacity: 1 !important;
+  min-width: 32px !important;
+  margin-left: 2px !important;
+  transform: none !important;
+}
+
+#lore .framer-alYk8[name="1"] .framer-1031for,
+#lore .framer-alYk8[name="2"] .framer-1031for,
+#lore .framer-alYk8[name="3"] .framer-1031for,
+#lore .framer-alYk8[name="4"] .framer-1031for,
+[data-framer-name="lore"] .framer-alYk8[name="1"] .framer-1031for,
+[data-framer-name="lore"] .framer-alYk8[name="2"] .framer-1031for,
+[data-framer-name="lore"] .framer-alYk8[name="3"] .framer-1031for,
+[data-framer-name="lore"] .framer-alYk8[name="4"] .framer-1031for {
+  z-index: 5 !important;
+  pointer-events: auto !important;
+}
+
+#lore .framer-alYk8[name="1"] .framer-4fvrl7,
+#lore .framer-alYk8[name="2"] .framer-4fvrl7,
+#lore .framer-alYk8[name="3"] .framer-4fvrl7,
+#lore .framer-alYk8[name="4"] .framer-4fvrl7,
+[data-framer-name="lore"] .framer-alYk8[name="1"] .framer-4fvrl7,
+[data-framer-name="lore"] .framer-alYk8[name="2"] .framer-4fvrl7,
+[data-framer-name="lore"] .framer-alYk8[name="3"] .framer-4fvrl7,
+[data-framer-name="lore"] .framer-alYk8[name="4"] .framer-4fvrl7 {
+  display: none !important;
+  pointer-events: none !important;
+}
+
+/*
+  Image-only lore slides (5?15) hidden ? carousel keeps video slots 1?4 only.
+  (Framer HTML left intact so hydrate/slider styling is not destroyed.)
+*/
+#lore [name="5"],
+#lore [name="6"],
+#lore [name="7"],
+#lore [name="8"],
+#lore [name="9"],
+#lore [name="10"],
+#lore [name="11"],
+#lore [name="12"],
+#lore [name="13"],
+#lore [name="14"],
+#lore [name="15"],
+#lore [data-framer-name="5"],
+#lore [data-framer-name="6"],
+#lore [data-framer-name="7"],
+#lore [data-framer-name="8"],
+#lore [data-framer-name="9"],
+#lore [data-framer-name="10"],
+#lore [data-framer-name="11"],
+#lore [data-framer-name="12"],
+#lore [data-framer-name="13"],
+#lore [data-framer-name="14"],
+#lore [data-framer-name="15"],
+[data-framer-name="lore"] [name="5"],
+[data-framer-name="lore"] [name="6"],
+[data-framer-name="lore"] [name="7"],
+[data-framer-name="lore"] [name="8"],
+[data-framer-name="lore"] [name="9"],
+[data-framer-name="lore"] [name="10"],
+[data-framer-name="lore"] [name="11"],
+[data-framer-name="lore"] [name="12"],
+[data-framer-name="lore"] [name="13"],
+[data-framer-name="lore"] [name="14"],
+[data-framer-name="lore"] [name="15"],
+[data-framer-name="lore"] [data-framer-name="5"],
+[data-framer-name="lore"] [data-framer-name="6"],
+[data-framer-name="lore"] [data-framer-name="7"],
+[data-framer-name="lore"] [data-framer-name="8"],
+[data-framer-name="lore"] [data-framer-name="9"],
+[data-framer-name="lore"] [data-framer-name="10"],
+[data-framer-name="lore"] [data-framer-name="11"],
+[data-framer-name="lore"] [data-framer-name="12"],
+[data-framer-name="lore"] [data-framer-name="13"],
+[data-framer-name="lore"] [data-framer-name="14"],
+[data-framer-name="lore"] [data-framer-name="15"] {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  overflow: hidden !important;
+  opacity: 0 !important;
+}
