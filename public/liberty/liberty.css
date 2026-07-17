@@ -1,5 +1,5 @@
 /* Liberty Animation Studio ? extended sections (matches existing site tokens) */
-#liberty-studio {
+.las-root {
   --las-bg: #000;
   --las-ink: #fff;
   --las-muted: #b8b0a8;
@@ -26,37 +26,37 @@
   overflow-y: visible;
 }
 
-#liberty-studio *,
-#liberty-studio *::before,
-#liberty-studio *::after {
+.las-root *,
+.las-root *::before,
+.las-root *::after {
   box-sizing: border-box;
 }
 
-#liberty-studio a {
+.las-root a {
   color: inherit;
   text-decoration: none;
 }
 
-#liberty-studio .las-wrap {
+.las-root .las-wrap {
   width: min(100% - (var(--las-pad) * 2), var(--las-max));
   margin-inline: auto;
 }
 
-#liberty-studio .las-section {
+.las-root .las-section {
   position: relative;
   padding: clamp(4rem, 10vw, 7.5rem) 0;
   border-top: 0;
   overflow: visible;
 }
 
-#liberty-studio .las-section .las-wrap,
-#liberty-studio .las-footer .las-wrap {
+.las-root .las-section .las-wrap,
+.las-root .las-footer .las-wrap {
   position: relative;
   z-index: 3;
 }
 
 /* Alternating bands: black ? theme orange */
-#liberty-studio .las-section--black {
+.las-root .las-section--black {
   background: #000;
   color: var(--las-ink);
 }
@@ -66,21 +66,21 @@
   Height matches panel aspect so content clears frames on every viewport.
   Framer top-of-page sections are untouched.
 */
-#liberty-studio .las-section--black.las-has-frame-top {
+.las-root .las-section--black.las-has-frame-top {
   padding-top: calc(var(--las-frame-top-h) + var(--las-frame-clear));
 }
 
-#liberty-studio .las-section--black.las-has-frame-bottom {
+.las-root .las-section--black.las-has-frame-bottom {
   padding-bottom: calc(var(--las-frame-bottom-h) + var(--las-frame-clear));
 }
 
-#liberty-studio .las-section--black.las-hero {
+.las-root .las-section--black.las-hero {
   /* hero has bottom panel only */
   padding-top: clamp(4.5rem, 12vw, 8rem);
   padding-bottom: calc(var(--las-frame-bottom-h) + var(--las-frame-clear));
 }
 
-#liberty-studio .las-section--orange {
+.las-root .las-section--orange {
   --las-ink: #000;
   --las-muted: rgba(0, 0, 0, 0.72);
   --las-accent: #000;
@@ -92,24 +92,24 @@
   padding-bottom: clamp(3.5rem, 9vw, 6rem);
 }
 
-#liberty-studio .las-section--orange .las-btn--primary {
+.las-root .las-section--orange .las-btn--primary {
   background: #000;
   border-color: #000;
   color: #ff5e00;
 }
 
-#liberty-studio .las-section--orange .las-btn--primary:hover {
+.las-root .las-section--orange .las-btn--primary:hover {
   background: #1a1a1a;
   border-color: #1a1a1a;
   color: #ff7a2e;
 }
 
-#liberty-studio .las-section--orange .las-btn--ghost {
+.las-root .las-section--orange .las-btn--ghost {
   color: #000;
   border-color: #000;
 }
 
-#liberty-studio .las-section--orange .las-btn--ghost:hover {
+.las-root .las-section--orange .las-btn--ghost:hover {
   background: rgba(0, 0, 0, 0.1);
 }
 
@@ -117,7 +117,7 @@
   Framer-matched edge panels (real <img>, not ::before/::after).
   width 102%, absolute, slight overhang past the section edge.
 */
-#liberty-studio .las-frame {
+.las-root .las-frame {
   position: absolute;
   left: 0;
   z-index: 1;
@@ -130,17 +130,17 @@
   -webkit-user-drag: none;
 }
 
-#liberty-studio .las-frame--top {
+.las-root .las-frame--top {
   top: -4px;
   aspect-ratio: 2938 / 378;
 }
 
-#liberty-studio .las-frame--bottom {
+.las-root .las-frame--bottom {
   bottom: -5px;
   aspect-ratio: 2916 / 368;
 }
 
-#liberty-studio .las-frame img {
+.las-root .las-frame img {
   display: block;
   width: 100%;
   height: 100%;
@@ -148,7 +148,7 @@
   object-position: center;
 }
 
-#liberty-studio .las-footer.las-section--orange {
+.las-root .las-footer.las-section--orange {
   position: relative;
   overflow: visible;
   padding-top: clamp(2.5rem, 8vw, 4rem);
@@ -156,7 +156,7 @@
   border-top: 0;
 }
 
-#liberty-studio .las-kicker {
+.las-root .las-kicker {
   margin: 0 0 0.75rem;
   color: var(--las-accent);
   font-family: var(--las-display);
@@ -165,7 +165,7 @@
   text-transform: uppercase;
 }
 
-#liberty-studio .las-h2 {
+.las-root .las-h2 {
   margin: 0 0 1rem;
   font-family: var(--las-display);
   font-size: clamp(2rem, 5vw, 3.5rem);
@@ -174,13 +174,13 @@
   text-transform: uppercase;
 }
 
-#liberty-studio .las-lead {
+.las-root .las-lead {
   margin: 0;
   max-width: 40rem;
   color: var(--las-muted);
 }
 
-#liberty-studio .las-btn {
+.las-root .las-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -195,26 +195,26 @@
   transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
-#liberty-studio .las-btn--primary {
+.las-root .las-btn--primary {
   background: var(--las-accent);
   color: #000;
 }
 
-#liberty-studio .las-btn--primary:hover {
+.las-root .las-btn--primary:hover {
   background: #ff7a2e;
   border-color: #ff7a2e;
 }
 
-#liberty-studio .las-btn--ghost {
+.las-root .las-btn--ghost {
   background: transparent;
   color: var(--las-ink);
 }
 
-#liberty-studio .las-btn--ghost:hover {
+.las-root .las-btn--ghost:hover {
   background: rgba(255, 94, 0, 0.12);
 }
 
-#liberty-studio .las-btn-row {
+.las-root .las-btn-row {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
@@ -222,14 +222,14 @@
 }
 
 /* Hero overlay (does not replace Framer hero ? sits as studio intro after Framer scroll) */
-#liberty-studio .las-hero {
+.las-root .las-hero {
   border-top: 0;
   background:
     radial-gradient(ellipse 80% 55% at 50% 0%, rgba(255, 94, 0, 0.22), transparent 70%),
     #000;
 }
 
-#liberty-studio .las-hero h1 {
+.las-root .las-hero h1 {
   margin: 0 0 1rem;
   max-width: 16ch;
   font-family: var(--las-display);
@@ -239,12 +239,12 @@
   text-transform: uppercase;
 }
 
-#liberty-studio .las-hero .las-lead {
+.las-root .las-hero .las-lead {
   font-size: 1.15rem;
 }
 
 /* Logos */
-#liberty-studio .las-logos {
+.las-root .las-logos {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.75rem;
@@ -252,12 +252,12 @@
 }
 
 @media (min-width: 720px) {
-  #liberty-studio .las-logos {
+  .las-root .las-logos {
     grid-template-columns: repeat(6, minmax(0, 1fr));
   }
 }
 
-#liberty-studio .las-logo {
+.las-root .las-logo {
   display: grid;
   place-items: center;
   min-height: 4.25rem;
@@ -273,25 +273,25 @@
 }
 
 /* About */
-#liberty-studio .las-about-grid {
+.las-root .las-about-grid {
   display: grid;
   gap: 2rem;
   margin-top: 2.25rem;
 }
 
 @media (min-width: 900px) {
-  #liberty-studio .las-about-grid {
+  .las-root .las-about-grid {
     grid-template-columns: 1.1fr 1fr;
     align-items: start;
   }
 }
 
-#liberty-studio .las-about-points {
+.las-root .las-about-points {
   display: grid;
   gap: 1.25rem;
 }
 
-#liberty-studio .las-about-points h3 {
+.las-root .las-about-points h3 {
   margin: 0 0 0.35rem;
   font-family: var(--las-display);
   font-size: 1.1rem;
@@ -300,36 +300,36 @@
   color: var(--las-accent);
 }
 
-#liberty-studio .las-about-points p {
+.las-root .las-about-points p {
   margin: 0;
   color: var(--las-muted);
 }
 
 /* Services / Why / Process / etc. lists */
-#liberty-studio .las-grid {
+.las-root .las-grid {
   display: grid;
   gap: 1rem;
   margin-top: 2.25rem;
 }
 
 @media (min-width: 700px) {
-  #liberty-studio .las-grid--2 {
+  .las-root .las-grid--2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  #liberty-studio .las-grid--3 {
+  .las-root .las-grid--3 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
-  #liberty-studio .las-grid--4 {
+  .las-root .las-grid--4 {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 
-#liberty-studio .las-item {
+.las-root .las-item {
   padding: 1.25rem 0;
   border-top: 1px solid var(--las-line);
 }
 
-#liberty-studio .las-item h3 {
+.las-root .las-item h3 {
   margin: 0 0 0.4rem;
   font-family: var(--las-display);
   font-size: 1.05rem;
@@ -337,21 +337,21 @@
   text-transform: uppercase;
 }
 
-#liberty-studio .las-item p {
+.las-root .las-item p {
   margin: 0;
   color: var(--las-muted);
 }
 
-#liberty-studio .las-process {
+.las-root .las-process {
   counter-reset: las-step;
 }
 
-#liberty-studio .las-process .las-item {
+.las-root .las-process .las-item {
   position: relative;
   padding-left: 3.25rem;
 }
 
-#liberty-studio .las-process .las-item::before {
+.las-root .las-process .las-item::before {
   counter-increment: las-step;
   content: counter(las-step, decimal-leading-zero);
   position: absolute;
@@ -364,23 +364,23 @@
 }
 
 /* Portfolio */
-#liberty-studio .las-work {
+.las-root .las-work {
   display: grid;
   gap: 1rem;
   margin-top: 2.25rem;
 }
 
 @media (min-width: 800px) {
-  #liberty-studio .las-work {
+  .las-root .las-work {
     grid-template-columns: 1.3fr 1fr;
     grid-template-rows: auto auto;
   }
-  #liberty-studio .las-work-card--feature {
+  .las-root .las-work-card--feature {
     grid-row: span 2;
   }
 }
 
-#liberty-studio .las-work-card {
+.las-root .las-work-card {
   position: relative;
   height: 14rem;
   min-height: 0;
@@ -394,23 +394,23 @@
   isolation: isolate;
 }
 
-#liberty-studio .las-work-card--feature {
+.las-root .las-work-card--feature {
   height: 100%;
   min-height: 22rem;
 }
 
 @media (min-width: 800px) {
-  #liberty-studio .las-work-card:not(.las-work-card--feature) {
+  .las-root .las-work-card:not(.las-work-card--feature) {
     height: 12.5rem;
   }
 
-  #liberty-studio .las-work-card--feature {
+  .las-root .las-work-card--feature {
     min-height: 26.5rem;
     height: 26.5rem;
   }
 }
 
-#liberty-studio .las-work-media {
+.las-root .las-work-media {
   position: absolute;
   inset: 0;
   z-index: 0;
@@ -423,7 +423,7 @@
   transition: transform 0.55s ease;
 }
 
-#liberty-studio .las-work-card::after {
+.las-root .las-work-card::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -434,16 +434,16 @@
   pointer-events: none;
 }
 
-#liberty-studio .las-work-card:hover .las-work-media {
+.las-root .las-work-card:hover .las-work-media {
   transform: scale(1.07);
 }
 
-#liberty-studio .las-work-content {
+.las-root .las-work-content {
   position: relative;
   z-index: 2;
 }
 
-#liberty-studio .las-work-card span {
+.las-root .las-work-card span {
   color: var(--las-accent);
   font-family: var(--las-display);
   font-size: 0.75rem;
@@ -452,7 +452,7 @@
   text-shadow: 0 1px 10px rgba(0, 0, 0, 0.55);
 }
 
-#liberty-studio .las-work-card h3 {
+.las-root .las-work-card h3 {
   margin: 0.4rem 0 0;
   font-family: var(--las-display);
   font-size: clamp(1.3rem, 3vw, 1.8rem);
@@ -462,15 +462,15 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  #liberty-studio .las-work-media,
-  #liberty-studio .las-work-card:hover .las-work-media {
+  .las-root .las-work-media,
+  .las-root .las-work-card:hover .las-work-media {
     transform: none;
     transition: none;
   }
 }
 
 /* Stats */
-#liberty-studio .las-stats {
+.las-root .las-stats {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.5rem;
@@ -478,12 +478,12 @@
 }
 
 @media (min-width: 800px) {
-  #liberty-studio .las-stats {
+  .las-root .las-stats {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 
-#liberty-studio .las-stat strong {
+.las-root .las-stat strong {
   display: block;
   font-family: var(--las-display);
   font-size: clamp(2.4rem, 6vw, 3.5rem);
@@ -491,7 +491,7 @@
   color: var(--las-accent);
 }
 
-#liberty-studio .las-stat span {
+.las-root .las-stat span {
   display: block;
   margin-top: 0.45rem;
   color: var(--las-muted);
@@ -501,7 +501,7 @@
 }
 
 /* Testimonials ? centered video row */
-#liberty-studio .las-videos {
+.las-root .las-videos {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.85rem;
@@ -512,13 +512,13 @@
 }
 
 @media (min-width: 900px) {
-  #liberty-studio .las-videos {
+  .las-root .las-videos {
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 1rem;
   }
 }
 
-#liberty-studio .las-video {
+.las-root .las-video {
   display: block;
   width: 100%;
   max-width: 12.5rem;
@@ -530,7 +530,7 @@
 }
 
 /* Pricing */
-#liberty-studio .las-price {
+.las-root .las-price {
   padding: 1.5rem 0;
   border-top: 1px solid var(--las-line);
   display: grid;
@@ -538,43 +538,43 @@
 }
 
 @media (min-width: 800px) {
-  #liberty-studio .las-price {
+  .las-root .las-price {
     grid-template-columns: 10rem 1fr auto;
     align-items: start;
   }
 }
 
-#liberty-studio .las-price h3 {
+.las-root .las-price h3 {
   margin: 0;
   font-family: var(--las-display);
   text-transform: uppercase;
   letter-spacing: 0.06em;
 }
 
-#liberty-studio .las-price .las-amount {
+.las-root .las-price .las-amount {
   color: var(--las-accent);
   font-family: var(--las-display);
   font-size: 1.4rem;
 }
 
-#liberty-studio .las-price ul {
+.las-root .las-price ul {
   margin: 0;
   padding: 0;
   list-style: none;
   color: var(--las-muted);
 }
 
-#liberty-studio .las-price li + li {
+.las-root .las-price li + li {
   margin-top: 0.35rem;
 }
 
 /* FAQ */
-#liberty-studio .las-faq details {
+.las-root .las-faq details {
   border-top: 1px solid var(--las-line);
   padding: 1rem 0;
 }
 
-#liberty-studio .las-faq summary {
+.las-root .las-faq summary {
   cursor: pointer;
   list-style: none;
   font-family: var(--las-display);
@@ -583,70 +583,70 @@
   font-size: 1rem;
 }
 
-#liberty-studio .las-faq summary::-webkit-details-marker {
+.las-root .las-faq summary::-webkit-details-marker {
   display: none;
 }
 
-#liberty-studio .las-faq summary::after {
+.las-root .las-faq summary::after {
   content: "+";
   float: right;
   color: var(--las-accent);
 }
 
-#liberty-studio .las-faq details[open] summary::after {
+.las-root .las-faq details[open] summary::after {
   content: "?";
 }
 
-#liberty-studio .las-faq p {
+.las-root .las-faq p {
   margin: 0.85rem 0 0;
   color: var(--las-muted);
   max-width: 42rem;
 }
 
 /* CTA band */
-#liberty-studio .las-cta-band .las-h2 {
+.las-root .las-cta-band .las-h2 {
   max-width: 16ch;
 }
 
 /* Contact */
-#liberty-studio .las-contact {
+.las-root .las-contact {
   display: grid;
   gap: 2.5rem;
   margin-top: 2rem;
 }
 
 @media (min-width: 900px) {
-  #liberty-studio .las-contact {
+  .las-root .las-contact {
     grid-template-columns: 1fr 1.1fr;
   }
 }
 
-#liberty-studio .las-contact-list {
+.las-root .las-contact-list {
   display: grid;
   gap: 1rem;
 }
 
-#liberty-studio .las-contact-list a {
+.las-root .las-contact-list a {
   color: var(--las-accent);
   font-family: var(--las-display);
   letter-spacing: 0.04em;
 }
 
-#liberty-studio .las-form {
+.las-root .las-form {
   display: grid;
   gap: 0.85rem;
 }
 
-#liberty-studio .las-form label {
+.las-root .las-form label {
   display: grid;
   gap: 0.35rem;
   color: var(--las-muted);
   font-size: 0.9rem;
 }
 
-#liberty-studio .las-form input,
-#liberty-studio .las-form select,
-#liberty-studio .las-form textarea {
+.las-root .las-form input,
+.las-root .las-form select,
+.las-root .las-form textarea {
   width: 100%;
   padding: 0.85rem 0.9rem;
   border: 1px solid var(--las-line);
@@ -655,14 +655,14 @@
   font: inherit;
 }
 
-#liberty-studio .las-form input:focus,
-#liberty-studio .las-form select:focus,
-#liberty-studio .las-form textarea:focus {
+.las-root .las-form input:focus,
+.las-root .las-form select:focus,
+.las-root .las-form textarea:focus {
   outline: 1px solid var(--las-accent);
   border-color: var(--las-accent);
 }
 
-#liberty-studio .las-form-note {
+.las-root .las-form-note {
   margin: 0;
   min-height: 1.25rem;
   color: var(--las-accent);
@@ -670,22 +670,22 @@
 }
 
 /* Footer */
-#liberty-studio .las-footer {
+.las-root .las-footer {
   padding: 3rem 0 2.5rem;
 }
 
-#liberty-studio .las-footer-grid {
+.las-root .las-footer-grid {
   display: grid;
   gap: 2rem;
 }
 
 @media (min-width: 800px) {
-  #liberty-studio .las-footer-grid {
+  .las-root .las-footer-grid {
     grid-template-columns: 1.4fr 1fr 1fr 1fr;
   }
 }
 
-#liberty-studio .las-footer h3 {
+.las-root .las-footer h3 {
   margin: 0 0 0.85rem;
   font-family: var(--las-display);
   font-size: 0.85rem;
@@ -694,21 +694,21 @@
   color: var(--las-accent);
 }
 
-#liberty-studio .las-footer ul {
+.las-root .las-footer ul {
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-#liberty-studio .las-footer li + li {
+.las-root .las-footer li + li {
   margin-top: 0.4rem;
 }
 
-#liberty-studio .las-footer a:hover {
+.las-root .las-footer a:hover {
   color: var(--las-accent);
 }
 
-#liberty-studio .las-footer-brand {
+.las-root .las-footer-brand {
   font-family: var(--las-display);
   font-size: 1.35rem;
   letter-spacing: 0.06em;
@@ -716,7 +716,7 @@
   margin: 0 0 0.75rem;
 }
 
-#liberty-studio .las-legal {
+.las-root .las-legal {
   margin-top: 2.5rem;
   padding-top: 1.25rem;
   border-top: 1px solid var(--las-line);
@@ -729,25 +729,212 @@
 }
 
 /* Soft reveal ? complements existing Lenis/Framer motion, does not replace it */
-#liberty-studio .las-reveal {
+.las-root .las-reveal {
   opacity: 0;
   transform: translateY(28px);
   transition: opacity 0.7s ease, transform 0.7s ease;
 }
 
-#liberty-studio .las-reveal.is-in {
+.las-root .las-reveal.is-in {
   opacity: 1;
   transform: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  #liberty-studio .las-reveal {
+  .las-root .las-reveal {
     opacity: 1;
     transform: none;
     transition: none;
   }
 }
 
+
+/* Hide Framer microdrama band (ZAMA ZAMA / WATCH NOW + van) */
+#microdrama,
+[data-framer-name="microdrama"],
+.framer-tdgkji {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  max-height: 0 !important;
+  overflow: hidden !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  pointer-events: none !important;
+  opacity: 0 !important;
+}
+
+/* Hide milk sticker image (nqEUhLRdCLspeUKMkktFnLA2INA055c) */
+[data-framer-name="milk"],
+.framer-1kqwn55 {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  opacity: 0 !important;
+}
+
+/* Hide jap + springbok stickers near shop */
+img[src*="7SbIBxIDblhUzl2Fh901pzkx3Oo0af6"],
+img[src*="P2IuN2P9gFsaybe5ig40bqUbtSk8089"],
+[data-framer-name="jap"],
+[data-framer-name="SAAAAA_SPRINGBOKKO"],
+.framer-s4pgi6,
+.framer-33cj4u {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  opacity: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+  overflow: hidden !important;
+}
+
+#las-lore-host,
+.las-lore-host {
+  width: 100%;
+  background: #ff5e00;
+  position: relative;
+  z-index: 2;
+  overflow: visible;
+}
+
+#las-lore-host .las-lore-shell {
+  width: 100%;
+  overflow: visible;
+}
+
+/* Hide duplicates still in the original Framer page tree only */
+.framer-UC2rV [data-framer-name="lore"],
+.framer-z69zk > [data-framer-name="lore"],
+.framer-z69zk > #lore,
+[data-framer-name="lore"][data-las-banner-replaced="1"] {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  max-height: 0 !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  pointer-events: none !important;
+  opacity: 0 !important;
+}
+
+/* Banner bottom — looping video replaces the section under album */
+#banner-botom-video,
+.las-banner-bottom-video {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+  background: #000;
+  flex: none;
+  align-self: stretch;
+  margin: 0;
+  padding: 0;
+}
+
+#banner-botom-video .las-banner-bottom-video__media,
+.las-banner-bottom-video .las-banner-bottom-video__media {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: min(56vw, 720px);
+  max-height: 90vh;
+  object-fit: cover;
+  object-position: center;
+  background: #000;
+  vertical-align: top;
+}
+
+/* Relocated copy must stay visible */
+#las-lore-host [data-framer-name="lore"],
+#las-lore-host #lore {
+  display: flex !important;
+  visibility: visible !important;
+  height: min-content !important;
+  max-height: none !important;
+  overflow: visible !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+  background: #ff5e00;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+}
+
+#las-lore-host .framer-b1q1f4-container,
+#las-lore-host .framer-kgp371-container,
+#las-lore-host .framer-1nj4myz,
+#las-lore-host .las-lore-prev {
+  pointer-events: auto !important;
+  z-index: 20 !important;
+  position: relative !important;
+}
+
+#las-lore-host .las-lore-prev {
+  flex: none !important;
+  width: 58px !important;
+  height: 58px !important;
+  display: block !important;
+}
+
+#las-lore-host .framer-1nj4myz {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 12px !important;
+}
+
+/* Lore section: replace ZAMA ZAMA / LORE with testimonials heading */
+#lore [data-framer-name="title"],
+[data-framer-name="lore"] [data-framer-name="title"] {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0.15em;
+  width: 100%;
+  text-align: center;
+}
+
+#lore .las-lore-heading,
+[data-framer-name="lore"] .las-lore-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2em;
+  width: 100%;
+  padding: 0.5rem 1rem;
+  z-index: 2;
+  pointer-events: none;
+}
+
+#lore .las-lore-kicker,
+[data-framer-name="lore"] .las-lore-kicker {
+  margin: 0;
+  font-family: "Conduit ITC Pro Regular", "Conduit Std Regular", Arial, sans-serif;
+  font-size: clamp(0.95rem, 2.2vw, 1.35rem);
+  font-weight: 400;
+  letter-spacing: 0.28em;
+  line-height: 1.2;
+  color: #000;
+  text-transform: uppercase;
+}
+
+#lore .las-lore-h2,
+[data-framer-name="lore"] .las-lore-h2 {
+  margin: 0;
+  font-family: "ArialBlackRegular Regular", "Arial Black", Arial, sans-serif;
+  font-size: clamp(2rem, 6.5vw, 4.5rem);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  line-height: 0.95;
+  color: #000;
+  text-transform: uppercase;
+}
 
 /* Lore carousel testimonial videos ? native controls, clickable above Framer layers */
 #lore video[data-las-lore-video],
@@ -870,3 +1057,114 @@
   overflow: hidden !important;
   opacity: 0 !important;
 }
+
+/* Tour package cards — slightly taller with more vertical room */
+#tour [data-framer-name="card screen"][data-las-package="1"],
+[data-framer-name="tour"] [data-framer-name="card screen"][data-las-package="1"] {
+  min-height: 460px !important;
+  padding-top: 48px !important;
+  padding-bottom: 52px !important;
+  justify-content: flex-start !important;
+}
+
+#tour [data-framer-name="card screen"][data-las-package="1"] > [data-framer-name="content"],
+[data-framer-name="tour"] [data-framer-name="card screen"][data-las-package="1"] > [data-framer-name="content"] {
+  flex: 1 1 auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  width: 100% !important;
+  min-height: 0 !important;
+}
+
+#tour [data-las-package-body],
+[data-framer-name="tour"] [data-las-package-body] {
+  min-height: 260px !important;
+  padding: 16px 12px 28px !important;
+  gap: 18px !important;
+  justify-content: space-between !important;
+  flex: 1 1 auto !important;
+}
+
+/* Hide Framer ZEF SHOP — portfolio sits in its place via .las-portfolio-host */
+#shop,
+[data-framer-name="shop"] {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  max-height: 0 !important;
+  overflow: hidden !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  pointer-events: none !important;
+  opacity: 0 !important;
+}
+
+#las-portfolio-host,
+.las-portfolio-host {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  position: relative;
+  z-index: 2;
+  overflow: visible;
+  background: #000;
+  flex: none;
+  align-self: stretch;
+}
+
+.las-portfolio-host .las-reveal {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+/* Template stays in Liberty block; only injected hosts are visible */
+#las-portfolio-source,
+.las-portfolio-source {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  max-height: 0 !important;
+  overflow: hidden !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Keep Framer bottom nav single-row and inside the metal frame */
+.framer-HsWRE .framer-stepqr[data-framer-name="Menu"] {
+  display: flex !important;
+  flex-flow: row nowrap !important;
+  align-items: flex-end !important;
+  gap: 7px !important;
+  width: max-content !important;
+  max-width: none !important;
+  height: min-content !important;
+  overflow: visible !important;
+}
+
+.framer-HsWRE .framer-stepqr[data-framer-name="Menu"] > div {
+  flex: none !important;
+  width: auto !important;
+  height: auto !important;
+  position: relative !important;
+}
+
+.framer-HsWRE .framer-stepqr[data-framer-name="Menu"] a,
+.framer-HsWRE .framer-stepqr[data-framer-name="Menu"] .framer-1kaz915 {
+  white-space: nowrap !important;
+}
+
+.framer-HsWRE .framer-stepqr[data-framer-name="Menu"] p.framer-text,
+.framer-HsWRE .framer-stepqr[data-framer-name="Menu"] .framer-styles-preset-1crlkit {
+  --framer-font-size: 15px !important;
+  --framer-letter-spacing: 0.045em !important;
+  font-size: 15px !important;
+  letter-spacing: 0.045em !important;
+}
+
+.framer-HsWRE.framer-1u9jtnf,
+.framer-HsWRE .framer-v8b2oe {
+  overflow: visible !important;
+}
+
